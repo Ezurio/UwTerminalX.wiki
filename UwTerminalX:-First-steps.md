@@ -22,6 +22,8 @@ Use the device dropbox to select the type of the device that has been connected,
 
 From the terminal tab, commands can be typed in the text box and sent to the module (this also shows data received from the device), right clicking on the terminal area will display the functionality that UwTerminalX supports. Downloading and running an application on a module is as easy as right clicking and selecting 'XCompile + Load + Run', selecting the smartBASIC source code file and clicking 'OK'.
 
+![UwTerminalX](http://uwterminalx.no-ip.org/Github/uwterminalx_menu.png)
+
 ##Additional Help
 
 For additional help, please see the help file included with UwTerminalX, available under the 'about' tab.
