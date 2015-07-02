@@ -26,6 +26,10 @@ There is instead a new online XCompilation feature which uses a cloud Laird serv
 
 UwTerminal has command line arguments for selecting a COM port with just a number, e.g. COM=2, this command line argument is supported in UwTerminalX but must use the full device name not just the COM port numer. For Windows, a UwTerminal of COM=2 would be COM=COM2 for UwterminalX. On Linux and Mac builds, this will be the full path of the device, e.g. COM=/dev/ttyS0
 
+##POLL support
+
+UwTerminal has an option to poll a USB port if it becomes disconnected and automatically reopen the connection to the device if it becomes available again, this feature has not been ported to UwTerminalX and therefore is not available.
+
 ##Error code lookup
 
 Both UwTerminal and UwTerminalX have error code lookup functionality, in UwTerminal an error code in hex can be looked up from the right click menu, in UwTerminalX there are two functions for looking up error codes depending upon the output format of the error code. UwTerminal's error code functionality is equivalent to 'Lookup Selected Error-Code (Hex)' in UwTerminalX.
