@@ -22,7 +22,27 @@ If you are running a 32 bit version of Linux then UwTerminalX should work as-is,
 
 ####Arch Linux 64 bit
 
+Open up a terminal and follow these instructions:
 
+	sudo su
+
+or if you do not have sudo:
+
+	su
+
+(Enter your password if prompted and press enter)
+
+	nano /etc/pacman.conf
+
+Search for the '[multilib]' line, remove the # character from the beginning of the line and from the beginning of the line below it, press ctrl + x and when prompted to save changes, press y and enter.
+
+	pacman -Syu
+
+	pacman -S lib32-glibc
+
+(Press y and enter when asked to confirm)
+
+Once the install has completed, you should be able to launch and use UwTerminalX.
 
 ####Ubuntu Linux 64 bit/Mint Linux 64 bit
 
