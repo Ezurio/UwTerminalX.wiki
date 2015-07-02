@@ -44,6 +44,14 @@ Search for the '[multilib]' line, remove the # character from the beginning of t
 
 Once the install has completed, you should be able to launch and use UwTerminalX.
 
+####Fedora Desktop 64 bit
+
+a
+
+####OpenSuSE 64 bit
+
+a
+
 ####Ubuntu Linux 64 bit/Mint Linux 64 bit
 
 Open up a terminal and type the following command and press enter:
