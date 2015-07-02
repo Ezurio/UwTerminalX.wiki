@@ -30,6 +30,16 @@ UwTerminal has command line arguments for selecting a COM port with just a numbe
 
 UwTerminal has an option to poll a USB port if it becomes disconnected and automatically reopen the connection to the device if it becomes available again, this feature has not been ported to UwTerminalX and therefore is not available.
 
+##Display updating
+
+In UwTerminal, when data is received from a module, it will be displayed instantly on the screen, however in UwTerminalX there is a slight delay, this is because UwTerminalX uses a display buffer instead of just directly adding data to the output.
+
+The delay in screen updating is user-configurable from the UwTerminalX.ini file, 'TextUpdateInterval' which is by default 80 (milliseconds), decreasing this will give faster screen updates at the expense of greater CPU usage, increaseing this will give slower screen updates but have lower CPU utilisation.
+
+##Coloured Terminal Output
+
+In UwTerminal, the text is colour coded depending upon what the data is, however in UwTerminalX, the terminal display is monotone and all text is one colour.
+
 ##Error code lookup
 
 Both UwTerminal and UwTerminalX have error code lookup functionality, in UwTerminal an error code in hex can be looked up from the right click menu, in UwTerminalX there are two functions for looking up error codes depending upon the output format of the error code. UwTerminal's error code functionality is equivalent to 'Lookup Selected Error-Code (Hex)' in UwTerminalX.
