@@ -44,6 +44,10 @@ Search for the '[multilib]' line, remove the # character from the beginning of t
 
 Once the install has completed, you should be able to launch and use UwTerminalX.
 
+####CentOS
+
+CentOS is not supported and UwTerminalX will not work on it.
+
 ####Fedora Desktop 64 bit
 
 Open up a terminal and follow these instructions:
@@ -59,11 +63,15 @@ Type your user or system password (if prompted), and press y and enter when prom
 
 Once the install has completed, you should be able to launch and use UwTerminalX.
 
+####Mint Linux 64 bit
+
+Mint Linux is supported out of the box, no futher action needs to be taken to execute and use it.
+
 ####OpenSuSE 64 bit
 
-The static build of UwTerminalX is not supported on OpenSuSE, UwTerminalX will need to be built on an OpenSuSE system to run on OpenSuSE.
+OpenSuSE installed with either a LXDE, GNOME or KDE GUI interface is supported as-is. OpenSuSE installed with an XFCE interface is not supported and the static UwTerminalX build on the releases page will not run, a binary will have to be built from the source code to run UwTerminalX on an OpenSuSE system with XFCE.
 
-####Ubuntu Linux 64 bit/Mint Linux 64 bit
+####Ubuntu Linux 64 bit
 
 Open up a terminal and type the following command and press enter:
 
