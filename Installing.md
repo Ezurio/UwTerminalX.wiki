@@ -46,7 +46,18 @@ Once the install has completed, you should be able to launch and use UwTerminalX
 
 ####Fedora Desktop 64 bit
 
-a
+Open up a terminal and follow these instructions:
+
+	sudo dnf install ldns.i686
+
+or
+
+	su
+	dnf install ldns.i686
+
+Type your user or system password (if prompted), and press y and enter when prompted to confirm installation.
+
+Once the install has completed, you should be able to launch and use UwTerminalX.
 
 ####OpenSuSE 64 bit
 
