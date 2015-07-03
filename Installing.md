@@ -61,7 +61,7 @@ Once the install has completed, you should be able to launch and use UwTerminalX
 
 ####OpenSuSE 64 bit
 
-a
+The static build of UwTerminalX is not supported on OpenSuSE, UwTerminalX will need to be built on an OpenSuSE system to run on OpenSuSE.
 
 ####Ubuntu Linux 64 bit/Mint Linux 64 bit
 
