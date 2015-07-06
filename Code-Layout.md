@@ -26,11 +26,15 @@ An example would be to add a new function that interacts with the serial port, h
 
 In UwxMainWindow.h:
 
-	Add a new define which includes a description of the function you are adding, to a define with a number on the end that is one higher than the previous mode define, e.g. #define MODE_MY_MARVELLOUS_FUNCTION 18
+Add a new define which includes a description of the function you are adding, to a define with a number on the end that is one higher than the previous mode define, e.g.
+
+	#define MODE_MY_MARVELLOUS_FUNCTION 18
 
 In UwxMainWindow.cpp:
 
-In the MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent), ui(new Ui::MainWindow) function, the right click menu is created, add your new function to this menu in the relevant section or create a new section if desired, e.g. gpSMenu1->addAction(new QAction("Magic Function", this));
+In the MainWindow::MainWindow(QWidget *parent) : QMainWindow(parent), ui(new Ui::MainWindow) function, the right click menu is created, add your new function to this menu in the relevant section or create a new section if desired, e.g.
+
+	gpSMenu1->addAction(new QAction("Magic Function", this));
 
 In the MainWindow::on_text_TermEditData_customContextMenuRequested function, create a new entry for your menu item or copy an existing one and change the name and add your code, e.g.
 
