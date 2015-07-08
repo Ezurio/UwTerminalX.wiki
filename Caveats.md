@@ -25,3 +25,7 @@ There is a bug in Qt that does not allow CP2105 devices to be opened, a fix is t
 ####(Mac) No support for opening/editing INI files
 
 Mac does not have native support for opening or editing INI files, therefore INI files needs to be manually set to be opened using TextEdit.
+
+####(Mac) Buttons all look different
+
+This seems to be a problem with Qt, buttons of different sizes are all styled differently for reasons unknown: https://forum.qt.io/topic/51596/in-os-x-qpushbutton-spontaneously-changes-style-when-width-is-less-than-50-pixels/2
