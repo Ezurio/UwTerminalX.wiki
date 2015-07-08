@@ -1,28 +1,27 @@
 This page lists some caveats in UwTerminalX:
 
-###Cancelling online requests is currently not supported
+####Cancelling online requests is currently not supported
 
 If an online request is cancelled, the online request will finish. If an online XCompile + load + run request is issued and cancelled then the XCompile will complete and the load will abort.
 
-###(Windows) Start-In directory must match the full path of UwTerminalX
+####(Windows) Start-In directory for shortcuts must match the full path of UwTerminalX
 
+If a shortcut is made to UwTerminalX, then the 'Start In' directory needs to match up with the directory that UwTerminalX is in for things like local XCompilers to be found in the executable directory.
 
+####Dragging the UwTerminalX window will freeze the current operation
 
-###Dragging the UwTerminalX window will freeze the current operation
+Whilst dragging the UwTerminalX window, the event loop will not process so any current proceedures such as downloading a file will pause until the window stops being dragged.
 
+####Byte count when streaming is bytes sent out to the buffer, not the total number of bytes actually sent out to the device
 
+####(Linux) There is no application icon
 
-###Byte count when streaming is bytes sent out to the buffer, not the total number of bytes actually sent out to the device
+On Linux, UwTerminalX does not have an icon, this is because icons are not stored as part of programs as they are on Windows/Mac.
 
+####Silicon Labs CP2105 needs port opening in another application before it can be opened in UwTerminalX
 
+There is a bug in Qt that does not allow CP2105 devices to be opened, a fix is to open the device in another program and then open it in UwTerminalX.
 
-###(Linux) There is no application icon
+####(Mac) No support for opening/editing INI files
 
-
-
-###Silicon Labs CP2105 needs port opening in another application before it can be opened in UwTerminalX
-
-
-
-###(Mac) No support for opening/editing INI files
-
+Mac does not have native support for opening or editing INI files, therefore INI files needs to be manually set to be opened using TextEdit.
