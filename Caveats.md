@@ -18,7 +18,7 @@ Whilst dragging the UwTerminalX window, the event loop will not process so any c
 
 On Linux, UwTerminalX does not have an icon, this is because icons are not stored as part of programs as they are on Windows/Mac.
 
-####--Silicon Labs CP2105 needs port opening in another application before it can be opened in UwTerminalX--
+#### --Silicon Labs CP2105 needs port opening in another application before it can be opened in UwTerminalX--
 
 There was a bug in Qt that would cause CP2105 devices to fail when attempting to open them, this has since been patched in Qt in a development branch. The patch for this issue has been applied to the Qt tree used when compiling the official UwTerminalX releases but will not be in mainstream Qt releases for some time so this is being kept as a reminder to those that compile their own versions of UwTerminalX on windows.
 
