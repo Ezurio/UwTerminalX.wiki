@@ -24,7 +24,7 @@ There is instead a new online XCompilation feature which uses a cloud Laird serv
 
 ##COM Ports in command line arguments
 
-UwTerminal has command line arguments for selecting a COM port with just a number, e.g. COM=2, this command line argument is supported in UwTerminalX but must use the full device name not just the COM port numer. For Windows, a UwTerminal of COM=2 would be COM=COM2 for UwterminalX. On Linux and Mac builds, this will be the full path of the device, e.g. COM=/dev/ttyS0
+UwTerminal has command line arguments for selecting a COM port with just a number, e.g. COM=2, this command line argument is supported in UwTerminalX as a migration feature for the Windows release, so it can use either the full device name or just the COM port number (COM=2 or COM=COM2). On Linux and Mac builds, this will need be the full path of the device, e.g. COM=/dev/ttyS0
 
 ##POLL support
 
