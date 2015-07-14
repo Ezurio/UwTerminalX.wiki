@@ -18,7 +18,15 @@ To install on Linux, simply download the tar file from the releases page and ext
 
 Replacing <version> with the version downloaded and <extract_location> with the location to extract it to (~/ will extract to your home directory)
 
-If you are running a 32 bit version of Linux then UwTerminalX should work as-is, however 64 bit versions of Linux will require 32 bit libraries installed to function, please follow the instructions below as per your distribution:
+(Some 64 bit versions of Linux will require 32 bit libraries installed to function). Please follow the instructions below as per your distribution:
+
+####Debian 32 bit
+
+
+
+####Fedora Desktop 32 bit/Mint Linux 32 bit/OpenSuSE 32 bit (KDE/Gnome3/LXDE/minimal installs only, XFCE does not work)/Ubuntu-14 LTS 32 bit/Ubuntu-15 32 bit
+
+All these distributions work fine as-is without additional libraries.
 
 ####Arch Linux 64 bit
 
@@ -48,6 +56,15 @@ Once the install has completed, you should be able to launch and use UwTerminalX
 
 CentOS is not supported and UwTerminalX will not work on it.
 
+####Debian 64 bit
+
+Debian 64 bit requires the 32 bit compatibility libraries installed to function. To install the required libraries, open a terminal and follow these instructions:
+
+	sudo dpkg --add-architecture i386
+	sudo apt-get install libdns100:i386 libisc95:i386
+
+Enter your user password when asked. Once the install has completed, you should be able to launch and use UwTerminalX.
+
 ####Fedora Desktop 64 bit
 
 Open up a terminal and follow these instructions:
@@ -71,6 +88,10 @@ Mint Linux is supported out of the box, no futher action needs to be taken to ex
 
 OpenSuSE installed with either a LXDE, GNOME or KDE GUI interface is supported as-is. OpenSuSE installed with an XFCE interface is not supported and the static UwTerminalX build on the releases page will not run, a binary will have to be built from the source code to run UwTerminalX on an OpenSuSE system with XFCE.
 
+####Sabayon Linux 64 bit
+
+Sabayon Linux will run UwTerminalX as-is without additional libraries.
+
 ####Ubuntu Linux 64 bit
 
 Open up a terminal and type the following command and press enter:
@@ -78,3 +99,9 @@ Open up a terminal and type the following command and press enter:
 	sudo apt-get install libdns100:i386 libisc95:i386
 
 Enter your user password when asked. Once the install has completed, you should be able to launch and use UwTerminalX.
+
+##BSD
+
+####FreeBSD
+
+UwTerminalX has been tested on FreeBSD and does work. Official builds are not created for FreeBSD and it will require a long process to get Qt5 installed and compile UwTerminalX which is not documented on this wiki, if you wish to use UwTerminalX on FreeBSD then please be aware that if you do so then there is no guarantee that it will work as expected and will be down to the end user to compile the code.
