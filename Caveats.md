@@ -29,3 +29,9 @@ Mac does not have native support for opening or editing INI files, therefore INI
 ####(Mac) Buttons all look different
 
 This seems to be a problem with Qt, buttons of different sizes are all styled differently for reasons unknown: https://forum.qt.io/topic/51596/in-os-x-qpushbutton-spontaneously-changes-style-when-width-is-less-than-50-pixels/2
+
+####(FreeBSD) Each serial port has 3 entries in the list of devices
+
+When running on FreeBSD, there is a bug in Qt that will list 3 devices for each serial port in the system, <device>, <device>.lock and <device>.init.
+
+The .lock and .init devices are not valid serial ports and attempting to open them will fail, the valid devices are those without .lock or .init at the end.
