@@ -28,6 +28,12 @@ Replacing <version> with the version downloaded and <extract_location> with the 
 
 All these distributions work fine as-is without additional libraries.
 
+####Arch Linux 32 bit
+
+For a reason not known, DNS resolution does not work on Arch Linux 32 bit with the official release, therefore none of the online functionality will work.
+
+To get UwTerminalX working on Arch Linux 32 bit, it will need to be compiled from source on the target system.
+
 ####Arch Linux 64 bit
 
 Open up a terminal and follow these instructions:
