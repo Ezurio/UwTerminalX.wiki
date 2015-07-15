@@ -32,6 +32,6 @@ This seems to be a problem with Qt, buttons of different sizes are all styled di
 
 ####(FreeBSD) Each serial port has 3 entries in the list of devices
 
-When running on FreeBSD, there is a bug in Qt that will list 3 devices for each serial port in the system, <device>, <device>.lock and <device>.init.
+When running on FreeBSD, there is a bug in Qt that will list 3 devices for each serial port in the system, \<device\>, \<device\>.lock and \<device\>.init.
 
 The .lock and .init devices are not valid serial ports and attempting to open them will fail, the valid devices are those without .lock or .init at the end.
