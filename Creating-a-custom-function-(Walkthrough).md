@@ -396,3 +396,7 @@ This final section of the tutorial deals with updating the version information (
 UwTerminalX by default has a limit of 19 functions that require use of the serial port, this can be changed up to a maximum of 49 but a line needs editing to allow this. Inside UwxMainWindow.cpp in the serial receive function is the line 'else if (gbTermBusy == false && gchTermMode2 > 0 && gchTermMode2 < 20)', simple increase the '< 20' line to a higher value to allow additional functions to be added.
 
 ![Image_47](http://uwterminalx.no-ip.org/Github/Sample_Addon/48.png)
+
+##Reference code
+
+For reference, there is a repository available with all the above changes applied, available under the UwTerminalX [sample-addon branch](https://github.com/LairdCP/UwTerminalX/tree/sample-addon).
