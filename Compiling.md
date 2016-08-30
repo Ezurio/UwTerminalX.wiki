@@ -32,6 +32,10 @@ Change the build type from debug to release by clicking the bottom left configur
 
 Or naviate to the folder using a file manager and , inside the release folder (if a release build was selected) or debug folder (if a debug build was selected) will be the UwTerminalX executable file, which can be executed by double clicking it and selecting 'run'.
 
+##(Optional) Removing UwTerminalX modules
+
+UwTerminalX has optional modules which can be removed for a smaller executable and faster build time if the functions are not needed. This a compile time option and cannot be changed once the executable has been built (all official UwTerminalX releases have all modules enabled). To disable one or more modules you need to edit the UwTerminalX.pro file and uncomment the define lines (corrisponding to the modules to not build), then run qmake, and finally build UwTerminalX.
+
 ##Additional Compilation Tasks
 
 For the official UwTerminalX releases, the executable files are compressed using UPX on the maximum compression option, this is an optional task, refer to [the UPX website](http://upx.sourceforge.net/) for more information
