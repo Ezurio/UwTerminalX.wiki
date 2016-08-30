@@ -12,7 +12,7 @@ Sets if the log file should be cleared before being opened, 1 = clear log file b
 
 ####LogEnable
 
-Controls is logging is enabled or not, 1 = enable logging, 0 = disable logging (Default: 0).
+Controls if logging is enabled or not, 1 = enable logging, 0 = disable logging (Default: 0).
 
 ####CompilerDir
 
@@ -34,6 +34,10 @@ This controls if a system tray icon should be displayed or not, 1 = show system 
 
 This is the interval (in milliseconds) between checking the various serial port signal inputs such as CTS, DSR, etc. note that a lower number will result in faster updates but a greater CPU usage (Default: 50).
 
+####TextUpdateInterval
+
+This is the interval (in milliseconds) between screen updates. Note that a lower number will result in faster updates but a greater CPU usage (Default: 80).
+
 ####PrePostXCompMode
 
 (Default: 0).
@@ -46,9 +50,21 @@ This is the interval (in milliseconds) between checking the various serial port 
 
 (Default: 0).
 
+####PrePostXCompFail
+
+(Default: 0).
+
 ####OnlineXComp
 
 This setting, when set to 1, will allow UwTerminalX to use Laird's online cloud XCompiler, when set to 0 it will disallow using this service (Note that when set to 0 on Linux or Mac, no XCompilation support will be available) (Default: 1).
+
+####SSLEnable
+
+When set to 1 will use HTTPS (SSL) for all communication with the UwTerminalX cloud server, verifying that the certificate matches (please note that the SSL build of UwTerminalX is required for this setting to be used), otherwise uses unencrypted HTTP. (Default: 1).
+
+####OnlineXCompServer
+
+This specifies the server to use when utilising the online functionality of the utility (update checking, error code downloads, XCompiling). The code tha runs on the official Laird server is not public so would require custom implementation to use a different server (Default: uwterminalx.no-ip.org).
 
 ####SkipDownloadDisplay
 
@@ -56,4 +72,16 @@ Controls if the data send/received whilst downloading to the module should be sh
 
 ####LastFileDirectory
 
-This is a path to the last directory that a file was selected in, it is automatically updated whenever a file is selected.
+This is a path to the last directory that a smartBASIC file was selected in, it is automatically updated whenever a file is selected.
+
+####LastOtherFileDirectory
+
+This is a path to the last directory that a non-smartBASIC file was selected in, it is automatically updated whenever a file is selected.
+
+####ConfirmClear
+
+When set to 1 will prompt the user before issuing a clear module command (selected via the terminal menu), otherwise will erase without confirmation (Default: 1).
+
+####ShiftEnterLineSeparator
+
+Defines the behavior of shift+enter: when 1 it will act as a line separator and when 0 will send all data in buffer, emulating the behavior of if just enter was pressed (Default: 1).
