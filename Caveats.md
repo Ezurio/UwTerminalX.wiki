@@ -20,7 +20,7 @@ This seems to be a problem with Qt, buttons of different sizes are all styled di
 
 ####(Mac) Each serial port has 2 entries in the list of devices
 
-When running on Mac, devices will appear as cu.<device> nd tty.<device>. The tty.<devie> should be selected.
+When running on Mac, devices will appear as cu.\<device\> and tty.\<device\>. The tty.\<device\> should be selected.
 
 ####(FreeBSD) Each serial port has 3 entries in the list of devices
 
