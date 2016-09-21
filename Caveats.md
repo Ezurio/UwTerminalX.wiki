@@ -1,9 +1,5 @@
 This page lists some caveats in UwTerminalX:
 
-####Cancelling online requests is currently not supported
-
-If an online request is cancelled, the online request will finish. If an online XCompile + load + run request is issued and cancelled then the XCompile will complete and the load will abort.
-
 ####(Windows) Start-In directory for shortcuts must match the full path of UwTerminalX
 
 If a shortcut is made to UwTerminalX, then the 'Start In' directory needs to match up with the directory that UwTerminalX is in for things like local XCompilers to be found in the executable directory.
@@ -18,17 +14,13 @@ Whilst dragging the UwTerminalX window, the event loop will not process so any c
 
 On Linux, UwTerminalX does not have an icon, this is because icons are not stored as part of programs as they are on Windows/Mac.
 
-####~~Silicon Labs CP2105 needs port opening in another application before it can be opened in UwTerminalX~~
-
-There was a bug in Qt that would cause CP2105 devices to fail when attempting to open them, this has since been patched in Qt in a development branch. The patch for this issue has been applied to the Qt tree used when compiling the official UwTerminalX releases but will not be in mainstream Qt releases for some time so this is being kept as a reminder to those that compile their own versions of UwTerminalX on windows.
-
-####(Mac) No support for opening/editing INI files
-
-Mac does not have native support for opening or editing INI files, therefore INI files needs to be manually set to be opened using TextEdit.
-
 ####(Mac) Buttons all look different
 
 This seems to be a problem with Qt, buttons of different sizes are all styled differently for reasons unknown: https://forum.qt.io/topic/51596/in-os-x-qpushbutton-spontaneously-changes-style-when-width-is-less-than-50-pixels/2
+
+####(Mac) Each serial port has 2 entries in the list of devices
+
+When running on Mac, devices will appear as cu.<device> nd tty.<device>. The tty.<devie> should be selected.
 
 ####(FreeBSD) Each serial port has 3 entries in the list of devices
 
