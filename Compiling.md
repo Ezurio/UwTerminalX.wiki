@@ -1,4 +1,4 @@
-##Windows
+## Windows
 
 If Qt is not installed on the target Windows machine, download it from [the Qt website](http://www.qt.io/download-open-source/) and refer to the Qt site for instructions on how to install Qt (ensure mingw is installed, the optional web components do not need to be installed which will space hard drive space).
 
@@ -6,7 +6,7 @@ Once installed, download the source code to UwTerminalX from the github reposito
 
 Change the build type from debug to release by clicking the bottom left configuration box, and now use the menu to build UwTerminalX (Build > Build All). Assuming all code compiles successfully, an application will be created. Click the 'Projects' tab on the left to see where the output file is created, then naviate to this directory, inside the release folder (if a release build was selected) or debug folder (if a debug build was selected) will be the UwTerminalX.exe executable file.
 
-##Mac
+## Mac
 
 Building UwTerminalX on Mac requires the developer tools to be installed (search for XCode on the app store). Once installed, Qt needs to be downloaded from [the Qt website](http://www.qt.io/download-open-source/), refer to the Qt site for instructions on how to install Qt.
 
@@ -14,7 +14,7 @@ Once installed, download the source code to UwTerminalX from the github reposito
 
 Change the build type from debug to release by clicking the bottom left configuration box, and now use the menu to build UwTerminalX (Build > Build All). Assuming all code compiles successfully, an application will be created. Click the 'Projects' tab on the left to see where the output file is created, then just open a new instance of Finder and navigate to this directory, inside the release folder (if a release build was selected) or debug folder (if a debug build was selected) will be the UwTerminalX executable file.
 
-##Linux
+## Linux
 
 Compiling on Linux requires that the Qt 5.x runtime and build tools are available, and the GCC compiler package is also installed, this will guide you how to compile UwTerminalX on an Arch Linux install.
 
@@ -32,10 +32,10 @@ Change the build type from debug to release by clicking the bottom left configur
 
 Or naviate to the folder using a file manager and , inside the release folder (if a release build was selected) or debug folder (if a debug build was selected) will be the UwTerminalX executable file, which can be executed by double clicking it and selecting 'run'.
 
-##(Optional) Removing UwTerminalX modules
+## (Optional) Removing UwTerminalX modules
 
 UwTerminalX has optional modules which can be removed for a smaller executable and faster build time if the functions are not needed. This a compile time option and cannot be changed once the executable has been built (all official UwTerminalX releases have all modules enabled). To disable one or more modules you need to edit the UwTerminalX.pro file and uncomment the define lines (corrisponding to the modules to not build), then run qmake, and finally build UwTerminalX.
 
-##Additional Compilation Tasks
+## Additional Compilation Tasks
 
 For the official UwTerminalX releases, the executable files are compressed using UPX on the maximum compression option, this is an optional task, refer to [the UPX website](http://upx.sourceforge.net/) for more information
