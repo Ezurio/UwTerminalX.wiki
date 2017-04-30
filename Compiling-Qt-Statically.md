@@ -1,14 +1,14 @@
 For distribution of UwTerminalX, all builds are built using static versions of Qt, most Linux distributions will not include a static Qt package so generally one will have to be built from scratch, this page documents how to build a static Qt release for Windows, Mac and Linux
 
-##Windows
+## Windows
 
 For Windows, the Qt package includes a script which can be ran in PowerShell to generate a static version of Qt, this simplifies the whole proceedure. The information to build a static version of Qt on Windows is on the Qt website, [available here](https://wiki.qt.io/Building_a_static_Qt_for_Windows_using_MinGW).
 
-##Mac
+## Mac
 
 For Mac, Qt will need to be compiled from source using Terminal (XCode needs to be installed to compile Qt), instructions for doing this are available on the Qt website, [available here](http://doc.qt.io/qt-5/osx-deployment.html).
 
-##Linux
+## Linux
 
 For Linux, Qt will need to be compiled from source, this can be done on any distribution but for the official UwTerminalX build server, it is running on a minimal Arch Linux system (please note that about 10GB of free space will be required to compile Qt).
 
