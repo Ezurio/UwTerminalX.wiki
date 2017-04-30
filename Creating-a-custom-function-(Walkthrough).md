@@ -1,6 +1,6 @@
 This is a short guide to creating an 'extension' for UwTerminalX that visually displays the space usage of a module and should be the basis for how to add code to UwTerminalX that communicates with a module as it goes through how to add to UwTerminalX's state machine system.
 
-##Part 1:
+## Part 1:
 
 1) Start by downloading the UwTerminalX source code from the master branch, you can do this by downloading a zip of the source code and extracting it, or cloning on your computer using the Github client. Once downloaded and extracted, open the UwTerminalX.pro project in Qt, it will ask you to configure it, accept the defaults. The full UwTerminalX project tree will be shown on the left-hand side of Qt. Right click the project, and click 'Add new'.
 
@@ -218,7 +218,7 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
 
 ![Image_26](http://uwterminalx.no-ip.org/Github/Sample_Addon/26.png)
 
-##Part 2:
+## Part 2:
 
 For the second part of the tutorial, another right click action will be added so that the module's FAT and Data size can be retrieved, this will be using the same function from the first part of the tutorial.
 
@@ -341,7 +341,7 @@ For the second part of the tutorial, another right click action will be added so
 
 ![Image_36](http://uwterminalx.no-ip.org/Github/Sample_Addon/36.png)
 
-##Part 3:
+## Part 3:
 
 This section deal with creating a resizable interface for the new form; by utilising Qt's layout blocks, a GUI form can be resized and the objects will be repositions and resized automatically. Out of the scope of this tutorial is the option to add minimum sizes of objects (for example to stop text being cut off if a user tries to make a form too small) along with other properties, for information on these please refer to [the Qt Documentation](http://doc.qt.io/qt-5/).
 
@@ -377,7 +377,7 @@ This section deal with creating a resizable interface for the new form; by utili
 
 ![Image_44](http://uwterminalx.no-ip.org/Github/Sample_Addon/45.png)
 
-##Part 4:
+## Part 4:
 
 This final section of the tutorial deals with updating the version information (which should be done if the code is updated, regardless if the update is a new feature or a bug fix).
 
@@ -391,12 +391,12 @@ This final section of the tutorial deals with updating the version information (
 
 ![Image_46](http://uwterminalx.no-ip.org/Github/Sample_Addon/47.png)
 
-##Important note on adding additional functions
+## Important note on adding additional functions
 
 UwTerminalX by default has a limit of 19 functions that require use of the serial port, this can be changed up to a maximum of 49 but a line needs editing to allow this. Inside UwxMainWindow.cpp in the serial receive function is the line 'else if (gbTermBusy == false && gchTermMode2 > 0 && gchTermMode2 < 20)', simple increase the '< 20' line to a higher value to allow additional functions to be added.
 
 ![Image_47](http://uwterminalx.no-ip.org/Github/Sample_Addon/48.png)
 
-##Reference code
+## Reference code
 
 For reference, there is a repository available with all the above changes applied, available under the UwTerminalX [sample-addon branch](https://github.com/LairdCP/UwTerminalX/tree/sample-addon).
