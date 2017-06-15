@@ -1,5 +1,9 @@
 This page lists some caveats in UwTerminalX:
 
+#### (Raspberry Pi) Issues with downloading/slow response times
+
+If using UwTerminalX on the original Raspberry Pi there may be some issues with downloading to modules having errors or where the general response time of UwTerminalX is slow, this is due to the slow speed of the single-core CPU on the original Raspberry Pi board. It is not recommended to use this board for performing speed tests as it is likely that the CPU will become a bottleneck when transferring data.
+
 #### (Windows) Start-In directory for shortcuts must match the full path of UwTerminalX
 
 If a shortcut is made to UwTerminalX, then the 'Start In' directory needs to match up with the directory that UwTerminalX is in for things like local XCompilers to be found in the executable directory.
