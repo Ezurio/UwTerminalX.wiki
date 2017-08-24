@@ -38,7 +38,7 @@ The error rate is the percentage of failed packets received in the test, not the
 
 Once the cancel button is clicked, data will stop being sent but will continue to be received until 5 seconds elapse or the cancel button is clicked again, this is to allow time to capture data that may still be stored in the buffers. The data-types are 64-bit with v1.09 of UwTerminalX and newer which should allow for running extended tests without issues:
 
-![UwTerminalX speed testing showing longer-term testing](http://uwterminalx.no-ip.org/Github/speed_result.png)
+![UwTerminalX speed testing showing longer-term testing](http://uwterminalx.no-ip.org/Github/speed_result.png?)
 
 The copy stats button will copy information and statistics from the current test which can be emailed or uploaded to share the statistics with others, for example:
 
