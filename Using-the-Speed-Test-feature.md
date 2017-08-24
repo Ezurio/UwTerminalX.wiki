@@ -56,6 +56,9 @@ The copy stats button will copy information and statistics from the current test
         > Unescaped Data String Length: 96
         > Unescaped Data String Size (bytes): 98
         > Unescape: Yes
+        > Send Delay: 0
+        > Synchronise receive timer: Yes
+        > Receive Delay: 0
         > Test Type: Send/Receive
     ---------------------------------
     Results:
