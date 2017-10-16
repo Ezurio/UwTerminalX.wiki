@@ -243,13 +243,15 @@ For the second part of the tutorial, another right click action will be added so
 
 27) Start by opening UwxMainWindow.cpp and renaming the existing right click menu added in the first part of the tutorial to 'Space Used (Data)' and adding a new option in with the name 'Space Used (FAT)'.
 
+```C++
     gpSMenu3->addAction(new QAction("Space Usage (Data)", this));
     gpSMenu3->addAction(new QAction("Space Usage (FAT)", this));
-
+```C++
 ![Image_27](http://uwterminalx.no-ip.org/Github/Sample_Addon/27.png)
 
 28) Update the right click selection code to use the new name in UwxMainWindow.cpp, also add in a new statement for the newly added right click option so that they both run the same code, then send 'at i 6' if the Data option was selected and 'at i 7' if the FAT option was selected.
 
+```C++
     else if (qaAction->text() == "Space Usage (Data)" || qaAction->text() == "Space Usage (FAT)")
     {
         //Get the space usage information from the module
@@ -281,6 +283,7 @@ For the second part of the tutorial, another right click action will be added so
             }
         }
     }
+```
 
 ![Image_28](http://uwterminalx.no-ip.org/Github/Sample_Addon/28.png)
 
@@ -290,10 +293,12 @@ For the second part of the tutorial, another right click action will be added so
 
 30) If you were to run the application now then both options would work, but the form doesn't show which item it is displaying, giving no visual feedback, so we will add a new label to fix this, start by opening UwxSpace.h and adding a new public slot function named 'SetupMode' with a boolean parameter named 'bMode':
 
+```C++
     void
     SetupMode(
         bool bMode
         );
+```
 
 ![Image_30](http://uwterminalx.no-ip.org/Github/Sample_Addon/30.png)
 
@@ -303,6 +308,7 @@ For the second part of the tutorial, another right click action will be added so
 
 32) Switch to UwxSpace.cpp and add the code for the SetupMode function which simply changes the label's text to 'FAT Segment' if bMode is true or 'Data Segment' if false:
 
+```C++
     void
     UwxSpace::SetupMode(
         bool bMode
@@ -319,11 +325,13 @@ For the second part of the tutorial, another right click action will be added so
             ui->label_Type->setText("Data segment");
         }
     }
+```
 
 ![Image_32](http://uwterminalx.no-ip.org/Github/Sample_Addon/32.png)
 
 33) Go to UwxMainWindow.cpp and just before the space form is opened in the serial receive function, add in a call to the SetupMode function: if the first parameter is 6 then call it with a false parameter, else call it with a true parameter.
 
+```C++
     else if (gchTermMode2 == MODE_SPACE_USAGE)
     {
         //Response to space used on module
@@ -345,6 +353,7 @@ For the second part of the tutorial, another right click action will be added so
             gpmErrorForm->SetMessage(&strMessage);
         }
     }
+```
 
 ![Image_33](http://uwterminalx.no-ip.org/Github/Sample_Addon/33.png)
 
@@ -402,7 +411,9 @@ This final section of the tutorial deals with updating the version information (
 
 45) Open UwxMainWindow.h and search for the '#define UwVersion' line, increment the value of the version which is in the format \<major\>.\<minor\>\<sub-minor\> where \<major\> is a numerical value greater than or equal to 0, \<minor\> is a numerical value from 0-99 and \<sub-minor\> is an optional alphabetical character from a-z, in this example the version number is changing from 1.01 to 1.01b.
 
+```C++
     #define UwVersion "1.01b" //Version string 
+```
 
 ![Image_45](http://uwterminalx.no-ip.org/Github/Sample_Addon/46.png)
 
