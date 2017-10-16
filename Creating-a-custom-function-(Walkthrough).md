@@ -176,10 +176,12 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
         }
     }
 ```
+
 ![Image_20](http://uwterminalx.no-ip.org/Github/Sample_Addon/20.png)
 
 21) Add the code for if the user click cancel in UwxMainWindow.cpp, this will just output a message on the screen and stop the state machine:
 
+```C++
     else if (gchTermMode == MODE_SPACE_USAGE)
     {
         //Cancel request to get module space usage information
@@ -193,11 +195,13 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
         gchTermMode2 = 0;
         gbTermBusy = false;
     }
+```
 
 ![Image_21](http://uwterminalx.no-ip.org/Github/Sample_Addon/21.png)
 
 22) The next code to add is when a response is received from the module in UwxMainWindow.cpp: this goes in the serial response function, as Qt has built-in support for regular expressions, it's easy to add in a matching function which will also split the data up (this also makes part 2 of this guide much simpler than manually checking all the data using string comparisons). If an invalid response is received (such as if the module doesn't support the function) then an error will be displayed instead.
 
+```C++
     else if (gchTermMode2 == MODE_SPACE_USAGE)
     {
         //Response to space used on module
@@ -218,6 +222,7 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
             gpmErrorForm->SetMessage(&strMessage);
         }
     }
+```
 
 ![Image_22](http://uwterminalx.no-ip.org/Github/Sample_Addon/22.png)
 
@@ -246,7 +251,8 @@ For the second part of the tutorial, another right click action will be added so
 ```C++
     gpSMenu3->addAction(new QAction("Space Usage (Data)", this));
     gpSMenu3->addAction(new QAction("Space Usage (FAT)", this));
-```C++
+```
+
 ![Image_27](http://uwterminalx.no-ip.org/Github/Sample_Addon/27.png)
 
 28) Update the right click selection code to use the new name in UwxMainWindow.cpp, also add in a new statement for the newly added right click option so that they both run the same code, then send 'at i 6' if the Data option was selected and 'at i 7' if the FAT option was selected.
