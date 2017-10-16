@@ -40,6 +40,7 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
 
 10) Here is where the code to be executed when the button is clicked goes, add in the following code which will close the dialogue when the button is clicked:
 
+```C++
     void
     UwxSpace::on_btn_Close_clicked(
         )
@@ -47,6 +48,7 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
         //Close button clicked, close popup.
         this->close();
     }
+```
 
 ![Image_10](http://uwterminalx.no-ip.org/Github/Sample_Addon/10.png)
 
@@ -56,6 +58,7 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
 
 12) Open UwxSpace.h and add a new function named SetupBars with 3 unsigned long parameters; ulTotal, ulFree and ulDeleted:
 
+```C++
     public slots:
         void
         SetupBars(
@@ -63,11 +66,13 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
             unsigned long ulFree,
             unsigned long ulDeleted
             );
+```
 
 ![Image_12](http://uwterminalx.no-ip.org/Github/Sample_Addon/12.png)
 
 13) Switch to UwxSpace.cpp and add the code for setting up the bar data:
 
+```C++
     void
     UwxSpace::SetupBars(
         unsigned long ulTotal,
@@ -83,48 +88,62 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
         ui->bar_Deleted->setValue(ulDeleted*100/ulTotal);
         ui->bar_Free->setValue(ulFree*100/ulTotal);
     }
+```
 
 ![Image_13](http://uwterminalx.no-ip.org/Github/Sample_Addon/13.png)
 
 14) Go to UwxMainWindow.h and include the newly created UwxSpace.h file:
 
+```C++
     #include "UwxSpace.h"
+```
 
 ![Image_14](http://uwterminalx.no-ip.org/Github/Sample_Addon/14.png)
 
 15) Switch to UwxMainWindow.cpp and create a new UwxSpace instance named gusSpaceForm:
 
+```C++
     UwxSpace *gusSpaceForm; //Space used form
+```
 
 ![Image_15](http://uwterminalx.no-ip.org/Github/Sample_Addon/15.png)
 
 16) Then initialise the object in the form creation function:
 
+```C++
     //Initialise space used form
     gusSpaceForm = new UwxSpace;
+```
 
 ![Image_16](http://uwterminalx.no-ip.org/Github/Sample_Addon/16.png)
 
 17) Also clear up the object by deleting it in the form deletion function:
 
+```C++
     delete gusSpaceForm;
+```
 
 ![Image_17](http://uwterminalx.no-ip.org/Github/Sample_Addon/17.png)
 
 18) Inside the form creation function, where the right click menu is created, add a new option to the list after the 'Data' sub-menu named 'Space Usage'.
 
+```C++
     gpSMenu3->addAction(new QAction("Space Usage", this));
+```
 
 ![Image_18](http://uwterminalx.no-ip.org/Github/Sample_Addon/18.png)
 
 19) Return to UwxMainWindow.h and add a new define for the space checking function (this is for the UwTerminalX state machine logic):
 
+```C++
     #define MODE_SPACE_USAGE 19
+```
 
 ![Image_19](http://uwterminalx.no-ip.org/Github/Sample_Addon/19.png)
 
 20) In UwxMainWindow.cpp, where the right click menu handlers are, add a new else if statement to check if the selection option is 'Space Usage' and add the code that will setup the UwTerminalX state machine and send the commands to the module. In this code example, the download timer is being activated and used in-case the module times out or doesn't respond, if this happens then the error shown will be that the module didn't respond to a file download - in an actual function addition it would be best to create a new timer and use that instead of modify the existing error message output to check what state the state machine is in and output an appropriate error message instead.
 
+```C++
     else if (qaAction->text() == "Space Usage")
     {
         //Get the space usage information from the module
@@ -156,7 +175,7 @@ This is a short guide to creating an 'extension' for UwTerminalX that visually d
             }
         }
     }
-
+```
 ![Image_20](http://uwterminalx.no-ip.org/Github/Sample_Addon/20.png)
 
 21) Add the code for if the user click cancel in UwxMainWindow.cpp, this will just output a message on the screen and stop the state machine:
