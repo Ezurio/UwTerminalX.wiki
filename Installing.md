@@ -18,6 +18,8 @@ To install on Linux, simply download the tar file from the releases page and ext
 
 Replacing <version> with the version downloaded and <extract_location> with the location to extract it to (~/ will extract to your home directory)
 
+You will need to grant non-root users access to USB devices with a udev rule, please see this page on the wiki for details: https://github.com/LairdCP/UwTerminalX/wiki/Granting-non-root-USB-device-access-(Linux)
+
 (Some 64 bit versions of Linux will require 32 bit libraries installed to function). Please follow the instructions below as per your distribution:
 
 #### Debian 32 bit
