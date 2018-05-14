@@ -20,6 +20,8 @@ Paste/type the following into the file:
 
     #FTDI permissions granted to users group
     SUBSYSTEM=="usb", ATTR{idProduct}=="6001", ATTR{idVendor}=="0403", MODE="0660", GROUP="users"
+    SUBSYSTEM=="usb", ATTRS{idProduct}=="6001", ATTRS{idVendor}=="0403", MODE="0660", GROUP="users"
+    SUBSYSTEMS=="usb-serial", MODE="0660", GROUP="users"
 
 Save and close the editor using ctrl + x, pressing y and enter. Then reload the udev rules:
 
