@@ -27,4 +27,4 @@ Save and close the editor using ctrl + x, pressing y and enter. Then reload the 
 
     udevadm control --reload
 
-You can now plug your USB devices/dongles in and non-root users will have full access to them without having to run the applications as the root user.
+You can now plug your USB devices/dongles in and non-root users will have full access to them without having to run the applications as the root user. If this does not work then you may have a system udev rule overriding this rule or causing a conflict, if so then you will need to resolve this issue without assistance from Laird, alternatively, running the application as root should also work.
