@@ -14,7 +14,7 @@ Before using UwTerminalX you might have to modify your system settings to allow 
 
 To install on Linux, simply download the tar file from the releases page and extract the contents to a folder where you want UwTerminalX located using your GUI or alternatively extract is using tar in a terminal as so:
 
-	tar xf UwTerminalX_<version>.tar <extract_location>
+	tar xf UwTerminalX_<version>.tar -C <extract_location>
 
 Replacing <version> with the version downloaded and <extract_location> with the location to extract it to (~/ will extract to your home directory)
 
