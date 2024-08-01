@@ -8,7 +8,12 @@ Change the build type from debug to release by clicking the bottom left configur
 
 ## Mac
 
-Building UwTerminalX on Mac requires the developer tools to be installed (search for XCode on the app store). Once installed, Qt needs to be downloaded from [the Qt website](http://www.qt.io/download-open-source/), refer to the Qt site for instructions on how to install Qt.
+Building UwTerminalX on Mac requires the developer tools to be installed (search for XCode on the app store). Once installed, Qt and the Qt Creator needs to be downloaded from [the Qt website](http://www.qt.io/download-open-source/), refer to the Qt site for instructions on how to install Qt − or use the [brew](https://brew.sh/) package manager (if available) and the below commands:
+
+**macOS Ventura (Version 13.x.x)** Thanks to [@Timofey](https://github.com/sittim).
+
+	brew install qt@5
+	brew install --cask qt-creator
 
 Once installed, download the source code to UwTerminalX from the github repository and extract it somewhere on your computer, then open Qt Creator and click 'load project', navigate to the directory you extracted the UwTerminalX source code into and select 'UwTerminalX.pro' then click open. Qt will then ask for the configuration to be created for the project if it's opening the project for the first time, ensure that the Mac Qt compiler is checked and click the 'OK' button.
 
@@ -16,7 +21,7 @@ Change the build type from debug to release by clicking the bottom left configur
 
 ## Linux
 
-Compiling on Linux requires that the Qt 5.x runtime and build tools are available, and the GCC compiler package is also installed, this will guide you how to compile UwTerminalX on an Arch Linux install. First, open a terminal and install the required packages
+Compiling on Linux requires that the Qt 5.x runtime and build tools are available, and the GCC compiler package is also installed, this will guide you how to compile and install UwTerminalX on an Arch or Ubuntu / Debian based Linux system. First, open a terminal and install the required packages
 
 **Arch**
 
