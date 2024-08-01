@@ -16,13 +16,11 @@ Change the build type from debug to release by clicking the bottom left configur
 
 ## Linux
 
-Compiling on Linux requires that the Qt 5.x runtime and build tools are available, and the GCC compiler package is also installed, this will guide you how to compile UwTerminalX on an Arch Linux install.
+Compiling on Linux requires that the Qt 5.x runtime and build tools are available, and the GCC compiler package is also installed, this will guide you how to compile UwTerminalX on an Arch Linux install. First, open a terminal and install the required packages
 
-First, open a terminal and install the required packages
+**Arch**
 
-	su
-	*enter root password and press enter*
-	pacman -S base-devel qt5-base qt5-serialport qt5-tools qtcreator
+	sudo pacman -S base-devel qt5-base qt5-serialport qt5-tools qtcreator
 
 Once installed, close the terminal and download the source code to UwTerminalX from the github repository, extract it somewhere on your computer, then open Qt Creator and click 'load project', navigate to the directory you extracted the UwTerminalX source code into and select 'UwTerminalX.pro' then click open. Qt will then ask for the configuration to be created for the project if it's opening the project for the first time, ensure that the Linux Desktop GCC compiler is checked and click the 'OK' button.
 
