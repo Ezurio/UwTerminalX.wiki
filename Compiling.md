@@ -22,6 +22,10 @@ Compiling on Linux requires that the Qt 5.x runtime and build tools are availabl
 
 	sudo pacman -S base-devel qt5-base qt5-serialport qt5-tools qtcreator
 
+**Ubuntu & Debian**
+
+	sudo apt-get install build-essential qtcreator qtbase5-dev qttools5-dev-tools libqt5serialport5-dev qt5-qmake libftdi1-dev libusb-1.0-0-dev
+
 Once installed, close the terminal and download the source code to UwTerminalX from the github repository, extract it somewhere on your computer, then open Qt Creator and click 'load project', navigate to the directory you extracted the UwTerminalX source code into and select 'UwTerminalX.pro' then click open. Qt will then ask for the configuration to be created for the project if it's opening the project for the first time, ensure that the Linux Desktop GCC compiler is checked and click the 'OK' button.
 
 Change the build type from debug to release by clicking the bottom left configuration box, and now use the menu to build UwTerminalX (Build > Build All). Assuming all code compiles successfully, an application will be created. Click the 'Projects' tab on the left to see where the output file is created, then either use a terminal to cd to that directory, adding release or debug on the end as appropriate, and execute it using
